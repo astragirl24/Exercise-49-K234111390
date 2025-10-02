@@ -1,0 +1,139 @@
+<html>
+    <head>
+        <title>
+            Exercise 49 - Đỗ Thị Diễm Hương - K234111390 
+        </title>
+        <style>
+            body {
+                display: flex;
+                justify-content: center;
+                align-items: flex-start; 
+                height: 100vh;
+                margin: 0;
+                background-color: #99CCFF;
+                font-family: Arial, Helvetica, sans-serif; 
+            }
+
+            .container {
+                width: 1000px;
+                margin-top: 60px; 
+                background-color: #ffffff; 
+                padding: 5px;
+                box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); 
+                border-radius: 8px;
+            }
+
+            .header {
+                background-color: #f8f8f8; 
+                color: red;
+                font-weight: 800;
+                font-size: 40px;
+                padding: 20px 0;
+                text-align: center;
+                font-family: Arial, Helvetica, sans-serif;
+                box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+                position: fixed;
+                top: 0;
+                left: 0;
+                width: 100%;
+                z-index: 1000;
+            }
+
+            form {
+                margin: 0;
+                padding: 20px;
+            }
+
+            table {
+                width: 100%;
+                margin-bottom: 20px;
+                display:flex;
+                flex-wrap: wrap;
+                justify-content: flex-start;
+                align-items: center;
+                padding: 10px;
+            }
+
+            td {
+                padding: 10px;
+                vertical-align: top;
+            }
+
+            h3 {
+                margin-bottom: 10px;
+                font-size: 16px;
+            }
+
+            input[type="radio"], input[type="checkbox"], input[type="text"], input[type="datetime"] {
+                margin-right: 10px;
+                display: inline-block;
+            }
+            input[type="text"]{
+                width: 100%;
+            }
+            img {
+                margin: 5px;
+                width: 30px;
+                height: 30px;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <form>
+                <p style="color: red; font-weight: 600; font-size: 30px;"> Online Classifieds Search Form </p>
+                <hr/>
+                <table>
+                    <tr>
+                        <td><h3>1. Search for a classified in the following sections:</h3></td>
+                    </tr>
+                    <tr>
+                        <td> <input type="radio" name="section"> Employment </td>
+                        <td> <input type="radio" name="section"> Personal </td>
+                    </tr>
+                    <tr> 
+                        <td> <input type="radio" name="section"> For Sale </td>
+                        <td> <input type="radio" name="section"> Miscellaneous </td>
+                    </tr>
+                    <tr> 
+                        <td> <input type="radio" name="section"> Housing </td>
+                        <td> <input type="radio" name="section"> All of the above </td>
+                    </tr>
+                    <tr>
+                        <td><h3>2. Search the following publications:</h3></td>
+                    </tr>
+                    <tr> 
+                        <td><input type="checkbox" name="publications"> Midwest Times</td>
+                        <td><input type="checkbox" name="publications"> Midwest News</td>
+                        <td><input type="checkbox" name="publications"> Employment Today</td>
+                    </tr>
+                    <tr>
+                        <td><input type="checkbox" name="publications"> Great Lakes Classifieds</td>
+                        <td><input type="checkbox" name="publications"> Middleton Daily</td>
+                        <td><input type="checkbox" name="publications"> Cashtown Daily News</td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <h3>3. From <input type="datetime" name="date1"> to <input type="datetime" name="date2"></h3>
+                        </td>
+                    </tr>
+                    <tr> 
+                        <td><h3>4. Enter a few keywords to describe the classified:</h3></td>
+                        
+                    </tr>
+                    <tr> <td><input type="text" name="keyword"></td> </tr>
+                    <tr>
+                        <td><h3>5. Click one of the options below:</h3></td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <img src="../ex49/Search.gif" alt="Search" width="100px" height="100px">
+                            <img src="../ex49/Help.gif" alt="Help" width="100px" height="100px">
+                            <img src="../ex49/Cancel.gif" alt="Cancel" width="100px" height="100px">
+                        </td>
+                    </tr>
+                </table>
+            </form>
+        </div>
+    </body>
+</html>
